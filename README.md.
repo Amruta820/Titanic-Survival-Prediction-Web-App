@@ -1,0 +1,73 @@
+# 🚢 Titanic Survival Prediction Using Decision Tree
+
+## 📌 Project Overview
+This project predicts whether a passenger would have survived the Titanic disaster using a Machine Learning Decision Tree Classifier.
+
+An interactive web application is developed using Streamlit, allowing users to enter passenger details and receive a survival prediction.
+
+## 🌐 Live Application
+[Click here to try the Titanic Survival Prediction App](https://titanic-survival-prediction-using-decision-tree-nvvehdldse8glj.streamlit.app/)
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+- Joblib
+
+## 📊 Machine Learning Model
+- Algorithm: Decision Tree Classifier
+- Maximum Tree Depth: 4
+- Dataset: Titanic dataset
+- Train-Test Split: 80:20
+
+## ⚙️ Features
+- Passenger class selection
+- Gender selection
+- Age selection
+- Number of siblings and spouses
+- Number of parents and children
+- Ticket fare selection
+- Port of embarkation selection
+- Real-time survival prediction
+- Estimated survival probability
+
+## 📂 Project Structure
+```text
+Titanic-Survival-Prediction-Web-App/
+│
+├── app.py
+├── requirements.txt
+├── titanic_model.joblib
+└── README.md
+```
+
+## ▶️ Run Locally
+
+1. Clone the repository:
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+2. Navigate to the project folder:
+```bash
+cd Titanic-Survival-Prediction-Web-App
+```
+
+3. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the application:
+```bash
+streamlit run app.py
+```
+
+## 🎯 Project Objective
+To understand the practical implementation of Machine Learning classification algorithms and deploy a predictive model as an interactive web application.
+
+## 👩‍💻 Developed By
+**Amruta S. Kitturmath**
+
+AI & ML Engineering Student
